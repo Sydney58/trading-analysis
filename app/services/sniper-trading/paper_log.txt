@@ -1,0 +1,9 @@
+/home/k/.pyenv/versions/3.10.19/bin/python3: can't open file '/home/k/trading-analysis/app/services/sniper-trading/paper_scheduler.py': [Errno 2] No such file or directory
+INFO:sniper:AI veto OFF
+ERROR:yfinance:$EURUSD=X: possibly delisted; no price data found  (period=730d)
+ERROR:yfinance:
+1 Failed download:
+ERROR:yfinance:['EURUSD=X']: possibly delisted; no price data found  (period=730d)
+2026-12-28 17:20 WAIT - no paper trade
+INFO:sniper:AI veto OFF
+2026-12-28 17:24 WAIT - no paper trade
